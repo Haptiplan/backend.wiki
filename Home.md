@@ -1,7 +1,7 @@
 Welcome to the Haptiplan-backend wiki!
 
 
-# code guideline:
+## code guideline:
 
 ### Should I use CamelCase or snake case?
 
@@ -14,7 +14,7 @@ We do code mostly in English. Here is Why:
 * We sometimes have non-German people working with us so it it's easy for them
 * We have some code coming from third parties (lib, framework,etc..), and this code is often in English, so we don't want to end up with a patchwork of  German-English code.
 
-# Coding Standards & Best Practices To Follow
+## Coding Standards & Best Practices To Follow
 
 * Write as few lines as possible.
 * Use appropriate naming conventions.
