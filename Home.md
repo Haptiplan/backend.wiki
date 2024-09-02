@@ -8,7 +8,7 @@ Welcome to the Haptiplan-backend wiki!
 First, consider readability. In general, snake case is considered easier to read because the underscores make it clear where one word ends and the next begins. Camel case, on the other hand, can be harder to read because the lack of separators can make it difficult to quickly parse a variable name.
 So in this project we are gonna use snake case for variable names and for class names and method names we are gonna use camelCase.
 
-### should I code in English or in German ?
+### Should I code in English or in German ?
 
 We do code mostly in English. Here is Why:
 * We sometimes have non-German people working with us so it it's easy for them
