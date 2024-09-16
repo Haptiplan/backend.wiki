@@ -9,8 +9,8 @@ We'll use snake case for variables and camel case for classes and methods.
 ### Route names
 
 For the routing names we use a dot to separate the words. 
-Example: 
-![grafik](https://github.com/user-attachments/assets/8e1072ce-94b4-4fca-a468-6778ee1ac728)
+Example: ->name('player.create')
+
 
 
 
