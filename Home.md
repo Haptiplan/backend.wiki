@@ -1,7 +1,7 @@
 # Welcome to the Haptiplan wiki!
 
 ## table of contents:
-code guideline
+[Code guideline](https://github.com/Haptiplan/backend/wiki/Code-guideline)
 
 ### Should I use camelcase or snake case?
 
