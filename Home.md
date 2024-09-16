@@ -1,8 +1,7 @@
 # Welcome to the Haptiplan wiki!
 
-
-
-## code guideline:
+## table of contents:
+code guideline
 
 ### Should I use camelcase or snake case?
 
@@ -26,7 +25,6 @@ We do code mostly in English. Here is Why:
 * Avoid long lines. It is easier for humans to read blocks of lines that are horizontally short and vertically long.
 * Use indentation to mark the beginning and end of control structures. Specify the code between them (Tips: There is a Plugin in VS code called Prettier that makes it automatically)
 
-## Haptiplan API Documentation: http://139.13.192.248/dist/
 
 
 
